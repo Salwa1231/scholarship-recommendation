@@ -1,0 +1,8 @@
+streamlit
+pandas
+pypdf
+sentence-transformers
+rank-bm25
+scikit-learn
+torch
+numpy
